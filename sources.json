@@ -108,6 +108,17 @@
       "include": ["plugins/**/SKILL.md"]
     },
     {
+      "key": "lead-scorer-outreach",
+      "owner": "nymphar-ai",
+      "repo": "lead-scorer-plugin",
+      "branch": "main",
+      "label": "NYMPHAR.AI · Lead Scorer Outreach",
+      "tier": "Plugin marketplace",
+      "upstream": "https://github.com/nymphar-ai/lead-scorer-plugin",
+      "include": ["plugins/lead-scorer-outreach/skills/*/SKILL.md"],
+      "note": "Proprietary upstream skills for the hosted Lead Scorer service. OAuth is required for workspace actions."
+    },
+    {
       "key": "wshobson-commands",
       "owner": "wshobson",
       "repo": "commands",
